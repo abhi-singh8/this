@@ -58,3 +58,4 @@ Use: Checking independence between variables.
 
 ![Chi-square test](Theory/Chi%20square%20text.jpg)
 
+
