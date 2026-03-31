@@ -31,22 +31,30 @@ Title:
 Multiple Bar Diagram showing boys and girls in different courses
 
 Data Used:
-Courses: BA, BCom, BSc, BMM
-Boys: 22, 24, 18, 20
-Girls: 20, 26, 20, 13
+           
+        Courses: BA, BCom, BSc, BMM
+
+        Boys: 22, 24, 18, 20
+
+        Girls: 20, 26, 20, 13
 
 R Code:
 
-boys <- c(22, 24, 18, 20)
-girls <- c(20, 26, 20, 13)
+       boys <- c(22, 24, 18, 20)
 
-data <- rbind(boys, girls)
+       girls <- c(20, 26, 20, 13)
 
-barplot(data,
-beside = TRUE,
-names.arg = c("BA","BCom","BSc","BMM"),
-col = c("blue","pink"),
-legend = c("Boys","Girls"))
+       data <- rbind(boys, girls)
+
+       barplot(data,
+
+       beside = TRUE,
+
+       names.arg = c("BA","BCom","BSc","BMM"),
+
+       col = c("blue","pink"),
+
+       legend = c("Boys","Girls"))
 # Graph:
 ![graph2](images/ex2.png)
 
@@ -57,19 +65,28 @@ Title:
 Pie Chart showing social media usage
 
 Data Used:
-Instagram: 35
-YouTube: 30
-Facebook: 20
-Others: 15
+
+        Instagram: 35
+
+        YouTube: 30
+
+        Facebook: 20
+
+        Others: 15
+
+
 
 R Code:
 
-apps <- c("Instagram","YouTube","Facebook","Others")
-usage <- c(35,30,20,15)
+       apps <- c("Instagram","YouTube","Facebook","Others")
 
-pie(usage,
-labels = apps,
-col = c("red","yellow","blue","green"))
+       usage <- c(35,30,20,15)
+
+       pie(usage,
+
+       labels = apps,
+
+       col = c("red","yellow","blue","green"))
 # Graph:
 ![graph3](images/ex3.png)
 
@@ -81,15 +98,18 @@ Title:
 Histogram showing distribution of marks
 
 Data Used:
-Marks: 45, 50, 55, 60, 65, 70, 75, 80, 85, 90
+          
+          Marks: 45, 50, 55, 60, 65, 70, 75, 80, 85, 90
 
 R Code:
 
-marks <- c(45,50,55,60,65,70,75,80,85,90)
+       marks <- c(45,50,55,60,65,70,75,80,85,90)
 
-hist(marks,
-col = "lightgreen",
-main = "Marks Distribution")
+       hist(marks,
+
+       col = "lightgreen",
+
+       main = "Marks Distribution")
 # Graph:
 ![graph4](images/ex4.png)
 
@@ -103,17 +123,20 @@ Title:
 Frequency Polygon of marks
 
 Data Used:
-Same marks data as above
+
+          Same marks data as above
 
 R Code:
 
-marks <- c(45,50,55,60,65,70,75,80,85,90)
+       marks <- c(45,50,55,60,65,70,75,80,85,90)
 
-h <- hist(marks, plot=FALSE)
+       h <- hist(marks, plot=FALSE)
 
-plot(h$mids, h$counts,
-type="o",
-col="blue")
+       plot(h$mids, h$counts,
+
+       type="o",
+
+       col="blue")
 # Graph:
 ![graph5](images/ex5.png)
 
@@ -126,19 +149,22 @@ Title:
 Ogive Curve for marks
 
 Data Used:
-Same marks data
+
+          Same marks data
 
 R Code:
 
-marks <- c(45,50,55,60,65,70,75,80,85,90)
+        marks <- c(45,50,55,60,65,70,75,80,85,90)
 
-h <- hist(marks, plot=FALSE)
+        h <- hist(marks, plot=FALSE)
 
-cf <- cumsum(h$counts)
+        cf <- cumsum(h$counts)
 
-plot(h$breaks[-1], cf,
-type="o",
-col="red")
+        plot(h$breaks[-1], cf,
+
+        type="o",
+
+        col="red")
 # Graph:
 ![graph6](images/ex6.png)
 
@@ -150,14 +176,15 @@ Title:
 Chi-Square Test
 
 Data Used:
-30 20
-25 25
+
+         30 20
+         25 25
 
 R Code:
 
-data <- matrix(c(30,20,25,25), nrow=2)
+        data <- matrix(c(30,20,25,25), nrow=2)
 
-chisq.test(data)
+        chisq.test(data)
 # Graph:
 ![graph7](images/ex7.png)
 
@@ -169,13 +196,14 @@ Title:
 One Sample T-Test
 
 Data Used:
-Marks: 60, 65, 70, 75, 80
+
+          Marks: 60, 65, 70, 75, 80
 
 R Code:
 
-marks <- c(60,65,70,75,80)
+       marks <- c(60,65,70,75,80)
 
-t.test(marks, mu=70)
+       t.test(marks, mu=70)
 # Graph:
 ![graph8](images/ex8.png)
 
@@ -188,14 +216,15 @@ Title:
 Two Sample T-Test
 
 Data Used:
-Group 1: 60, 65, 70, 75, 80
-Group 2: 55, 60, 65, 70, 75
+
+         Group 1: 60, 65, 70, 75, 80
+         Group 2: 55, 60, 65, 70, 75
 
 R Code:
 
-g1 <- c(60,65,70,75,80)
-g2 <- c(55,60,65,70,75)
+      g1 <- c(60,65,70,75,80)
+      g2 <- c(55,60,65,70,75)
 
-t.test(g1, g2)
+      t.test(g1, g2)
 # Graph:
 ![graph9](images/ex9.png)
